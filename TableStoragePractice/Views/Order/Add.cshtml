@@ -1,0 +1,23 @@
+﻿@model TableStoragePractice.Models.Order
+
+<h2>Add Order</h2>
+
+<form asp-action="Add" method="post">
+    <div class="form-group">
+        <label>Customer Name</label>
+        <input asp-for="CustomerName" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Product Name</label>
+        <input asp-for="ProductName" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Quantity</label>
+        <input asp-for="Quantity" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Total Price</label>
+        <input asp-for="TotalPrice" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-success">Save Order</button>
+</form>
